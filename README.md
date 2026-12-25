@@ -51,6 +51,14 @@ El sistema incluye una interfaz desacoplada `RsvpStore` con selección automáti
 - Configura en tus variables de entorno `ADMIN_KEY="tu_clave_secreta"`.
 - Permite ver el total de confirmaciones, el conteo total de asistentes, buscador en tiempo real y exportar la lista completa a archivo CSV compatible con Excel (UTF-8 con BOM).
 
+### Notificaciones por Correo (Resend · Opcional)
+Cada vez que un invitado confirma su asistencia, el servidor puede enviar un correo automático mediante la API HTTP de Resend (sin dependencias adicionales). Configura estas 3 variables de entorno:
+- `RESEND_API_KEY`: API key de tu cuenta en Resend.
+- `RESEND_FROM_EMAIL`: Remitente con dominio verificado en Resend (ej. `Los 60 de Walfre <avisos@corazondcoco.com>`).
+- `RSVP_NOTIFY_EMAILS`: Uno o varios correos destinatarios separados por coma (ej. `tio@gmail.com,familiar@gmail.com`).
+
+Si falta alguna de estas variables o Resend no responde dentro de 4 segundos, el envío se omite sin afectar la confirmación del invitado.
+
 ---
 
 ## 3. Despliegue en Vercel y Dominio

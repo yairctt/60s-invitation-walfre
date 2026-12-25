@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { rsvpFormSchema } from "@/types/rsvp";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { getRsvpStore } from "@/lib/rsvp-store";
+import { sendRsvpNotification } from "@/lib/notifications/resend";
 
 export async function POST(req: NextRequest) {
   try {
@@ -81,6 +82,15 @@ export async function POST(req: NextRequest) {
         { status: 500 }
       );
     }
+
+    await sendRsvpNotification({
+      fullName,
+      guestsCount,
+      phone: phone || "",
+      message: message || "",
+      ip,
+      createdAt: new Date().toISOString(),
+    });
 
     return NextResponse.json({
       success: true,

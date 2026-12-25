@@ -31,7 +31,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mis60walfretorres.com"),
+  metadataBase: new URL("https://mis60walfretorres.vercel.app"),
   title: "Los 60 de Walfre",
   description: "Te invitamos a celebrar los 60 años de Walfre Torres Antolín · 30 de diciembre · Chacaltianguis, Veracruz.",
   robots: {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Los 60 de Walfre",
     description: "Te invitamos a celebrar los 60 años de Walfre Torres Antolín · 30 de diciembre · Chacaltianguis, Veracruz.",
-    url: "https://mis60walfretorres.com",
+    url: "https://mis60walfretorres.vercel.app",
     siteName: "Los 60 de Walfre",
     locale: "es_MX",
     type: "website",
