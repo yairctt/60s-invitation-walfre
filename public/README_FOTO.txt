@@ -1,6 +1,6 @@
 FOTOGRAFÍA PRINCIPAL DE LA INVITACIÓN:
 
-hero.jpg
+hero.jpeg
 Coloca aquí la fotografía de Walfre para el fondo del inicio (Hero).
 - Se mostrará a pantalla completa vertical.
 - Los textos están ubicados en la parte inferior para dejar su rostro y torso 100% visibles.

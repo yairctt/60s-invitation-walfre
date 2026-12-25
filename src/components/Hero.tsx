@@ -48,7 +48,7 @@ export default function Hero() {
       */}
       <div ref={photoRef} className="absolute inset-0 w-full h-full z-0 pointer-events-none will-change-transform">
         <Image
-          src="/hero.jpg"
+          src="/hero.jpeg"
           alt="Walfre Torres Antolín"
           fill
           priority

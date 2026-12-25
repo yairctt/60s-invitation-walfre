@@ -21,7 +21,7 @@ export default function HomePage() {
       {/* Escenario de escritorio: la misma fotografía, desenfocada, detrás de la columna */}
       <div className="hidden sm:block fixed inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
         <Image
-          src="/hero.jpg"
+          src="/hero.jpeg"
           alt=""
           fill
           sizes="100vw"
