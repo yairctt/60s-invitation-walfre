@@ -52,6 +52,7 @@ export default function Hero() {
           alt="Walfre Torres Antolín"
           fill
           priority
+          quality={95}
           sizes="(max-width: 460px) 100vw, 460px"
           className="object-cover"
           style={{ objectPosition: "82% top" }}
