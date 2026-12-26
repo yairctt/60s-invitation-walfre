@@ -38,7 +38,7 @@ export const EVENT_CONFIG: EventConfig = {
   // Datos del lugar
   VENUE_NAME: "Salón Las Regaderas",
   VENUE_ADDRESS: "95560 Chacaltianguis, Veracruz",
-  MAPS_URL: "https://maps.app.goo.gl/eSCuP7g7uu8iAyUr5",
+  MAPS_URL: "https://maps.app.goo.gl/FB1pbVHLHpCmsXqA6",
   WAZE_URL: "https://waze.com/ul?q=Salon%20Las%20Regaderas%20Chacaltianguis&navigate=yes",
 
   // WhatsApp para confirmación opcional (si está vacío, el botón no se renderiza)
